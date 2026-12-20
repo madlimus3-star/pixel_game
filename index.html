@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0a120c">
+  <title>Meadow Walk — Pixel Art Game</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'><rect width='8' height='8' fill='%236ca843'/><rect x='3' y='1' width='1' height='1' fill='%23fbf7e6'/><rect x='2' y='2' width='3' height='1' fill='%23fbf7e6'/><rect x='3' y='2' width='1' height='1' fill='%23f2c64a'/><rect x='3' y='3' width='1' height='1' fill='%23ece4c9'/><rect x='3' y='4' width='1' height='3' fill='%234f8b35'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="screen">
+      <canvas id="game" width="320" height="180" tabindex="0"
+        aria-label="Meadow Walk เกมพิกเซลอาร์ต เดินบนทุ่งหญ้าด้วย WASD หรือปุ่มลูกศร"></canvas>
+      <div class="vignette" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <header class="brand" aria-hidden="true">
+    <span class="dot"></span>
+    <span>Meadow Walk</span>
+  </header>
+
+  <div class="hint" id="hint">
+    <span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>
+    <span class="or">หรือ</span>
+    <span class="keys"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></span>
+    <span class="or">เพื่อเดิน</span>
+  </div>
+
+  <p class="rotate-note" aria-hidden="true">หมุนหน้าจอเป็นแนวนอนเพื่อเล่นเต็มจอ</p>
+
+  <div class="touch" id="touch" aria-label="ปุ่มควบคุมบนหน้าจอ">
+    <button class="tbtn up" data-dir="up" aria-label="เดินขึ้น">▲</button>
+    <button class="tbtn left" data-dir="left" aria-label="เดินซ้าย">◀</button>
+    <button class="tbtn right" data-dir="right" aria-label="เดินขวา">▶</button>
+    <button class="tbtn down" data-dir="down" aria-label="เดินลง">▼</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
